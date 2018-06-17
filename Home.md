@@ -64,10 +64,10 @@ Rectangle {
 
 ## Documentation
 
-Look at Qt website to have the full documentation of the QML language and javascript. Here are only the specific objects provided by Magic2Snes.
+Look at Qt website (or other online tutorial) to have the full documentation of the QML language and javascript. Here are only the specific objects provided by Magic2Snes.
 
-The USB2Snes object
+[USB2Snes](https://github.com/Skarsnik/Magic2snes/wiki/USB2Snes) object
 
-memory object
+[memory](https://github.com/Skarsnik/Magic2snes/wiki/memory)
 
-bit object
+[https://github.com/Skarsnik/Magic2snes/wiki/bit](https://github.com/Skarsnik/Magic2snes/wiki/bit) object

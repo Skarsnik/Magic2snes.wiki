@@ -70,4 +70,4 @@ Look at Qt website (or other online tutorial) to have the full documentation of 
 
 [memory](https://github.com/Skarsnik/Magic2snes/wiki/memory)
 
-[https://github.com/Skarsnik/Magic2snes/wiki/bit](https://github.com/Skarsnik/Magic2snes/wiki/bit) object
+[bit](https://github.com/Skarsnik/Magic2snes/wiki/bit) object

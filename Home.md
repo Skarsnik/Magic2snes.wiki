@@ -1,6 +1,6 @@
 Welcome to the Magic2snes wiki!
 
-Magic2Snes is a tool to help you write applications or small scripts using USB2Snes without the need to learn a complex programming language. It executes QML scripts (see more at [QML Language](http://doc.qt.io/qt-5/qmlapplications.html) so you can write very simple scripts or full interactive complex applications.
+Magic2Snes is a tool to help you write applications or small scripts using USB2Snes without the need to learn a complex programming language. It executes QML scripts (see more at [QML Language](http://doc.qt.io/qt-5/qmlapplications.html) ) so you can write very simple scripts or full interactive complex applications.
 
 If you are just a user of a script/application written for Magic2Snes go to the [Users](https://github.com/Skarsnik/Magic2snes/wiki/Users) page
 

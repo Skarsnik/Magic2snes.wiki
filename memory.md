@@ -1,6 +1,6 @@
 Magic2Snes provide you with a memory object to read the memory from the USB2Snes.
 
-There are some things you need to be aware of when working with the USB2Snes memory comparing to an emulator. First, it's not very free to read the memory from the USB2SNes, reading the whole WRAM can take 200-400 ms. You cannot access everything from the SNES (like registers). USB2Snes have actually a limited space to store memory so some roms with special chip can make some memory value not usable. 
+There are some things you need to be aware of when working with the USB2Snes memory comparing to an emulator. First, it's not very free to read the memory from the USB2SNes, reading the whole WRAM can take 200-400 ms. You cannot access everything from the SNES (like registers). USB2Snes has actually a limited space to store memory so some roms with special chip can make some memory value not usable. 
 
 
 There is no write function yet to not encourage people to write applications to cheat easily.
